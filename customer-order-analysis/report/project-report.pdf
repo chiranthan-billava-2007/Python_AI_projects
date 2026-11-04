@@ -1,0 +1,4526 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R] /Count 10 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Title (Analyzing Customer Orders Using Python) /Subject (Course-End Project Report) /Creator (Python 3 standard library) /CreationDate (D:20261029153655) >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2096 >>
+stream
+0.090 0.180 0.320 rg
+0.00 671.89 595.28 170.00 re f
+0.820 0.380 0.100 rg
+0.00 665.89 595.28 6.00 re f
+0.820 0.880 0.960 rg
+BT
+/F2 10.5 Tf
+1 0 0 1 54.00 773.89 Tm
+(COURSE-END PROJECT REPORT) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 27 Tf
+1 0 0 1 54.00 723.89 Tm
+(Analyzing Customer Orders) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 27 Tf
+1 0 0 1 54.00 690.89 Tm
+(Using Python) Tj
+ET
+0.220 0.260 0.320 rg
+BT
+/F1 14.5 Tf
+1 0 0 1 54.00 601.89 Tm
+(Customer segmentation, category revenue, and) Tj
+ET
+0.220 0.260 0.320 rg
+BT
+/F1 14.5 Tf
+1 0 0 1 54.00 579.89 Tm
+(cross-selling insights from a fictional retail dataset) Tj
+ET
+0.820 0.380 0.100 RG
+2.0 w 54.00 555.89 m 264.00 555.89 l S
+0.380 0.400 0.440 rg
+BT
+/F2 8.3 Tf
+1 0 0 1 54.00 513.89 Tm
+(DATASET) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F2 10.2 Tf
+1 0 0 1 199.00 513.89 Tm
+(10 customers, 26 orders, 5 categories, 17 products) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 504.89 m 541.28 504.89 l S
+0.380 0.400 0.440 rg
+BT
+/F2 8.3 Tf
+1 0 0 1 54.00 482.89 Tm
+(TOTAL REVENUE ANALYZED) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F2 10.2 Tf
+1 0 0 1 199.00 482.89 Tm
+($2,939.00) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 473.89 m 541.28 473.89 l S
+0.380 0.400 0.440 rg
+BT
+/F2 8.3 Tf
+1 0 0 1 54.00 451.89 Tm
+(AVERAGE ORDER VALUE) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F2 10.2 Tf
+1 0 0 1 199.00 451.89 Tm
+($113.04) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 442.89 m 541.28 442.89 l S
+0.380 0.400 0.440 rg
+BT
+/F2 8.3 Tf
+1 0 0 1 54.00 420.89 Tm
+(IMPLEMENTATION) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F2 10.2 Tf
+1 0 0 1 199.00 420.89 Tm
+(Python 3 standard library only) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 411.89 m 541.28 411.89 l S
+0.380 0.400 0.440 rg
+BT
+/F2 8.3 Tf
+1 0 0 1 54.00 389.89 Tm
+(ACADEMIC PERIOD) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F2 10.2 Tf
+1 0 0 1 199.00 389.89 Tm
+(October 2026) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 380.89 m 541.28 380.89 l S
+0.380 0.400 0.440 rg
+BT
+/F3 9 Tf
+1 0 0 1 54.00 104.00 Tm
+(This report uses a fictional dataset created for academic purposes.) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F3 9 Tf
+1 0 0 1 54.00 90.00 Tm
+(All monetary values are in US dollars. Revenue is not profit.) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 6558 >>
+stream
+0.380 0.400 0.440 rg
+BT
+/F2 7.5 Tf
+1 0 0 1 54.00 807.89 Tm
+(ANALYZING CUSTOMER ORDERS USING PYTHON) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F2 7.5 Tf
+1 0 0 1 416.21 807.89 Tm
+(COURSE-END PROJECT REPORT) Tj
+ET
+0.780 0.800 0.840 RG
+0.6 w 54.00 799.89 m 541.28 799.89 l S
+0.090 0.180 0.320 rg
+BT
+/F2 15 Tf
+1 0 0 1 54.00 752.00 Tm
+(Executive Summary) Tj
+ET
+0.820 0.380 0.100 RG
+1.4 w 54.00 744.00 m 541.28 744.00 l S
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 715.20 Tm
+(This project analyzes a fictional retail dataset containing 10 customers, 26 orders, 17 unique products, and 5) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 701.20 Tm
+(product categories. The implementation uses only Python's built-in data structures and standard library. It) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 687.20 Tm
+(calculates customer spending, classifies buyers, aggregates category revenue, ranks customers and) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 673.20 Tm
+(products, and examines cross-category purchasing.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 652.20 Tm
+(The dataset represents $2,939.00 in total revenue, with an average order value of $113.04. Electronics is the) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 638.20 Tm
+(highest-revenue category at $2,058.46, contributing 70.0% of total revenue. 7 of 10 customers are high-value) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 624.20 Tm
+(buyers \(above $100\), and they generate $2,735.04 \(93.1% of revenue\). The top three customers generate) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 610.20 Tm
+($2,076.71 \(70.7% of revenue\).) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 589.20 Tm
+(8 customers purchase from at least two categories, showing that multi-category baskets are common.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 575.20 Tm
+(However, only 2 of 5 electronics buyers also purchased clothing, which suggests a targeted cross-selling) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 561.20 Tm
+(opportunity. The report recommends retention of high-value customers, careful bundling of low-priced) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 547.20 Tm
+(frequent items, targeted clothing promotions for electronics buyers, and collection of product cost data before) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 533.20 Tm
+(making profit claims.) Tj
+ET
+0.910 0.950 0.990 rg
+54.00 469.00 487.28 50.00 re f
+0.720 0.820 0.920 RG
+0.5 w 54.00 469.00 487.28 50.00 re S
+0.820 0.380 0.100 rg
+54.00 469.00 4.00 50.00 re f
+0.090 0.180 0.320 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 68.00 503.00 Tm
+(Key finding) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.4 Tf
+1 0 0 1 68.00 490.00 Tm
+(Electronics accounts for 70.0% of revenue, while the top three customers account for 70.7%. Revenue is) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.4 Tf
+1 0 0 1 68.00 477.00 Tm
+(highly concentrated in both a category and a small customer group.) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 15 Tf
+1 0 0 1 54.00 439.00 Tm
+(1. Introduction) Tj
+ET
+0.820 0.380 0.100 RG
+1.4 w 54.00 431.00 m 541.28 431.00 l S
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 403.00 Tm
+(1.1 Background) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 377.20 Tm
+(Retail businesses generate large numbers of customer orders. Even a small order dataset can reveal useful) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 363.20 Tm
+(patterns when it is organized and analyzed systematically. This project uses Python to explore customer) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 349.20 Tm
+(spending, product categories, purchasing frequency, and cross-category behavior in a fictional retail store.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 328.20 Tm
+(The project deliberately avoids external data-analysis libraries. The goal is to demonstrate how lists, tuples,) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 314.20 Tm
+(dictionaries, sets, loops, conditionals, list comprehensions, and sorting can be combined to produce a) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 300.20 Tm
+(complete, understandable analysis.) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 280.00 Tm
+(1.2 Objectives) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 254.70 Tm
+(1.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 254.70 Tm
+(Store customer names, order records, product categories, and customer product lists using appropriate) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 241.20 Tm
+(built-in data structures.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 225.70 Tm
+(2.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 225.70 Tm
+(Calculate each customer's total spending and classify the customer as a high-value, moderate-value, or) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 212.20 Tm
+(low-value buyer.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 196.70 Tm
+(3.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 196.70 Tm
+(Calculate revenue by product category without double-counting orders.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 181.20 Tm
+(4.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 181.20 Tm
+(Extract unique products and categories and analyze product purchase frequency.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 165.70 Tm
+(5.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 165.70 Tm
+(Identify the top three customers, multi-category buyers, and customers who purchased both electronics and) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 152.20 Tm
+(clothing.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 136.70 Tm
+(6.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 136.70 Tm
+(Present evidence-based insights and practical recommendations, while clearly distinguishing revenue from) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 123.20 Tm
+(profit.) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 108.00 Tm
+(1.3 Scope and definitions) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 82.20 Tm
+(The analysis is descriptive and uses one fictional snapshot of orders. Each order records a customer name,) Tj
+ET
+0.820 0.840 0.870 RG
+0.6 w 54.00 50.00 m 541.28 50.00 l S
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 284.96 34.00 Tm
+(Page 2) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 54.00 34.00 Tm
+(Course-End Project | Fictional dataset) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 411.45 34.00 Tm
+(Revenue analysis, not profit analysis) Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 7337 >>
+stream
+0.380 0.400 0.440 rg
+BT
+/F2 7.5 Tf
+1 0 0 1 54.00 807.89 Tm
+(ANALYZING CUSTOMER ORDERS USING PYTHON) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F2 7.5 Tf
+1 0 0 1 416.21 807.89 Tm
+(COURSE-END PROJECT REPORT) Tj
+ET
+0.780 0.800 0.840 RG
+0.6 w 54.00 799.89 m 541.28 799.89 l S
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 761.20 Tm
+(one product, the selling price, and the product category. Revenue means the sum of selling prices. Profit is) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 747.20 Tm
+(not calculated because the dataset does not include product cost, discount, return, tax, or shipping data.) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 15 Tf
+1 0 0 1 54.00 717.00 Tm
+(2. Methodology) Tj
+ET
+0.820 0.380 0.100 RG
+1.4 w 54.00 709.00 m 541.28 709.00 l S
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 681.00 Tm
+(2.1 Dataset design) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 655.20 Tm
+(The dataset was designed to contain a realistic mix of spending levels and purchasing patterns. It contains 10) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 641.20 Tm
+(fictional customers, 26 order records, 5 categories, and 17 unique products. Prices are in US dollars. Every) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 627.20 Tm
+(customer has at least one order, and the dataset includes high-value, moderate-value, and low-value buyers.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 606.20 Tm
+(An order is represented as an immutable tuple: \(customer_name, product, price, category\). The complete) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 592.20 Tm
+(order list is the single source of truth for revenue calculations. The customer-to-products dictionary is derived) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 578.20 Tm
+(from the same records and is used for retrieval and display, not for revenue aggregation.) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 558.00 Tm
+(2.2 Data structures) Tj
+ET
+0.090 0.180 0.320 rg
+54.00 523.30 487.28 19.70 re f
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 58.00 530.70 Tm
+(Structure) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 168.00 530.70 Tm
+(Use in this project) Tj
+ET
+0.720 0.740 0.780 RG
+0.5 w 54.00 523.30 m 541.28 523.30 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 511.00 Tm
+(List) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 168.00 511.00 Tm
+(Stores customer names and the list of order tuples.) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 503.60 m 541.28 503.60 l S
+0.950 0.960 0.970 rg
+54.00 483.90 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 491.30 Tm
+(Tuple) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 168.00 491.30 Tm
+(Stores one order as \(customer, product, price, category\).) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 483.90 m 541.28 483.90 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 471.60 Tm
+(Dictionary) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 168.00 471.60 Tm
+(Maps customers to products, products to categories, and aggregates spending and revenue.) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 464.20 m 541.28 464.20 l S
+0.950 0.960 0.970 rg
+54.00 444.50 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 451.90 Tm
+(Set) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 168.00 451.90 Tm
+(Stores unique products, unique categories, and category membership groups.) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 444.50 m 541.28 444.50 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 432.20 Tm
+(List comprehension) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 168.00 432.20 Tm
+(Identifies customers who purchased electronics.) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 424.80 m 541.28 424.80 l S
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 406.80 Tm
+(2.3 Analysis procedure) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 381.50 Tm
+(1.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 381.50 Tm
+(Validate the dataset: every order must reference a known customer and product, the category must match) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 368.00 Tm
+(the product mapping, and prices must be positive.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 352.50 Tm
+(2.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 352.50 Tm
+(Build a dictionary mapping each customer to the products they ordered using update\(\), setdefault\(\), and) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 339.00 Tm
+(append\(\).) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 323.50 Tm
+(3.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 323.50 Tm
+(Loop over the order list to calculate each customer's total spending and the revenue for each product) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 310.00 Tm
+(category.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 294.50 Tm
+(4.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 294.50 Tm
+(Classify customers using the spending thresholds: above $100 is high-value; $50 through $100 inclusive is) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 281.00 Tm
+(moderate-value; below $50 is low-value.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 265.50 Tm
+(5.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 265.50 Tm
+(Create sets of unique products and categories, and use set intersections to find customers who purchased) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 252.00 Tm
+(both electronics and clothing.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 236.50 Tm
+(6.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 236.50 Tm
+(Sort customers by spending and products by frequency. Ties are broken alphabetically by name to keep) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 223.00 Tm
+(rankings deterministic.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 207.50 Tm
+(7.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 207.50 Tm
+(Generate business insights from the calculated results and state the limitations of the dataset.) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 192.30 Tm
+(2.4 Ranking and tie rules) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 166.50 Tm
+(Customer rankings use descending total spending as the primary key and customer name in ascending) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 152.50 Tm
+(alphabetical order as the secondary key. Product-frequency rankings use descending count and then product) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 138.50 Tm
+(name. Category revenue rankings use descending revenue and then category name. These rules ensure that) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 124.50 Tm
+(equal values always produce the same output order.) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 104.30 Tm
+(2.5 Correctness controls) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 78.50 Tm
+(The program includes self-checks that compare total revenue calculated from orders, customer totals, and) Tj
+ET
+0.820 0.840 0.870 RG
+0.6 w 54.00 50.00 m 541.28 50.00 l S
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 284.96 34.00 Tm
+(Page 3) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 54.00 34.00 Tm
+(Course-End Project | Fictional dataset) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 411.45 34.00 Tm
+(Revenue analysis, not profit analysis) Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 5685 >>
+stream
+0.380 0.400 0.440 rg
+BT
+/F2 7.5 Tf
+1 0 0 1 54.00 807.89 Tm
+(ANALYZING CUSTOMER ORDERS USING PYTHON) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F2 7.5 Tf
+1 0 0 1 416.21 807.89 Tm
+(COURSE-END PROJECT REPORT) Tj
+ET
+0.780 0.800 0.840 RG
+0.6 w 54.00 799.89 m 541.28 799.89 l S
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 761.20 Tm
+(category totals. It also checks the classification boundaries at exactly $50.00 and $100.00. The calculations) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 747.20 Tm
+(were independently verified against expected values before this report was produced. Because every order is) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 733.20 Tm
+(counted once, revenue is not double-counted.) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 713.00 Tm
+(2.6 Tools and constraints) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 687.20 Tm
+(The analysis program uses Python 3 and its standard library only. No pandas, NumPy, database, or web) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 673.20 Tm
+(framework is used. The report was generated from the verified analysis results without third-party Python) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 659.20 Tm
+(packages.) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 15 Tf
+1 0 0 1 54.00 629.00 Tm
+(3. Sample Dataset) Tj
+ET
+0.820 0.380 0.100 RG
+1.4 w 54.00 621.00 m 541.28 621.00 l S
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 593.00 Tm
+(3.1 Dataset overview) Tj
+ET
+0.090 0.180 0.320 rg
+54.00 558.30 487.28 19.70 re f
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 58.00 565.70 Tm
+(Measure) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 308.00 565.70 Tm
+(Value) Tj
+ET
+0.720 0.740 0.780 RG
+0.5 w 54.00 558.30 m 541.28 558.30 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 546.00 Tm
+(Customers) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 527.61 546.00 Tm
+(10) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 538.60 m 541.28 538.60 l S
+0.950 0.960 0.970 rg
+54.00 518.90 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 526.30 Tm
+(Orders) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 527.61 526.30 Tm
+(26) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 518.90 m 541.28 518.90 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 506.60 Tm
+(Product categories) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 532.44 506.60 Tm
+(5) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 499.20 m 541.28 499.20 l S
+0.950 0.960 0.970 rg
+54.00 479.50 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 486.90 Tm
+(Unique products) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 527.61 486.90 Tm
+(17) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 479.50 m 541.28 479.50 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 467.20 Tm
+(Total revenue) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 498.58 467.20 Tm
+($2,939.00) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 459.80 m 541.28 459.80 l S
+0.950 0.960 0.970 rg
+54.00 440.10 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 447.50 Tm
+(Average customer spending) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 505.84 447.50 Tm
+($293.90) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 440.10 m 541.28 440.10 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 427.80 Tm
+(Average order value) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 505.84 427.80 Tm
+($113.04) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 420.40 m 541.28 420.40 l S
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 402.40 Tm
+(3.2 Product-category mapping) Tj
+ET
+0.090 0.180 0.320 rg
+54.00 367.70 487.28 19.70 re f
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 58.00 375.10 Tm
+(Category) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 158.00 375.10 Tm
+(Products) Tj
+ET
+0.720 0.740 0.780 RG
+0.5 w 54.00 367.70 m 541.28 367.70 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 355.40 Tm
+(Books) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 158.00 355.40 Tm
+(Data Science Handbook, Python Guide) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 348.00 m 541.28 348.00 l S
+0.950 0.960 0.970 rg
+54.00 328.30 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 335.70 Tm
+(Clothing) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 158.00 335.70 Tm
+(Jacket, Jeans, Scarf, Sneakers, T-Shirt) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 328.30 m 541.28 328.30 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 316.00 Tm
+(Electronics) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 158.00 316.00 Tm
+(Headphones, Keyboard, Laptop, Smartphone, Smartwatch) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 308.60 m 541.28 308.60 l S
+0.950 0.960 0.970 rg
+54.00 288.90 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 296.30 Tm
+(Home) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 158.00 296.30 Tm
+(Blender, Coffee Maker, Desk Lamp) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 288.90 m 541.28 288.90 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 276.60 Tm
+(Sports) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 158.00 276.60 Tm
+(Water Bottle, Yoga Mat) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 269.20 m 541.28 269.20 l S
+0.380 0.400 0.440 rg
+BT
+/F3 9.2 Tf
+1 0 0 1 54.00 250.40 Tm
+(The full list of 26 order records appears in Appendix A. Customer names, products, and prices are fictional and were) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F3 9.2 Tf
+1 0 0 1 54.00 236.40 Tm
+(created only for this academic project.) Tj
+ET
+0.820 0.840 0.870 RG
+0.6 w 54.00 50.00 m 541.28 50.00 l S
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 284.96 34.00 Tm
+(Page 4) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 54.00 34.00 Tm
+(Course-End Project | Fictional dataset) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 411.45 34.00 Tm
+(Revenue analysis, not profit analysis) Tj
+ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 11232 >>
+stream
+0.380 0.400 0.440 rg
+BT
+/F2 7.5 Tf
+1 0 0 1 54.00 807.89 Tm
+(ANALYZING CUSTOMER ORDERS USING PYTHON) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F2 7.5 Tf
+1 0 0 1 416.21 807.89 Tm
+(COURSE-END PROJECT REPORT) Tj
+ET
+0.780 0.800 0.840 RG
+0.6 w 54.00 799.89 m 541.28 799.89 l S
+0.090 0.180 0.320 rg
+BT
+/F2 15 Tf
+1 0 0 1 54.00 752.00 Tm
+(4. Results) Tj
+ET
+0.820 0.380 0.100 RG
+1.4 w 54.00 744.00 m 541.28 744.00 l S
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 716.00 Tm
+(4.1 Customer spending and classification) Tj
+ET
+0.090 0.180 0.320 rg
+54.00 681.30 487.28 19.70 re f
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 58.00 688.70 Tm
+(Customer) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 176.00 688.70 Tm
+(Orders) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 224.00 688.70 Tm
+(Categories) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 290.00 688.70 Tm
+(Total spending) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 395.00 688.70 Tm
+(Classification) Tj
+ET
+0.720 0.740 0.780 RG
+0.5 w 54.00 681.30 m 541.28 681.30 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 669.00 Tm
+(Aarav Sharma) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 193.58 669.00 Tm
+(3) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 250.58 669.00 Tm
+(3) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 348.30 669.00 Tm
+($1,018.98) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 395.00 669.00 Tm
+(High-value buyer) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 661.60 m 541.28 661.60 l S
+0.950 0.960 0.970 rg
+54.00 641.90 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 649.30 Tm
+(Bianca Rossi) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 193.58 649.30 Tm
+(3) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 250.58 649.30 Tm
+(1) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 355.56 649.30 Tm
+($184.93) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 395.00 649.30 Tm
+(High-value buyer) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 641.90 m 541.28 641.90 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 629.60 Tm
+(Chen Wei) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 193.58 629.60 Tm
+(2) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 250.58 629.60 Tm
+(1) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 355.56 629.60 Tm
+($779.49) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 395.00 629.60 Tm
+(High-value buyer) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 622.20 m 541.28 622.20 l S
+0.950 0.960 0.970 rg
+54.00 602.50 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 609.90 Tm
+(Diana Okafor) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 193.58 609.90 Tm
+(3) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 250.58 609.90 Tm
+(3) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 355.56 609.90 Tm
+($108.99) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 395.00 609.90 Tm
+(High-value buyer) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 602.50 m 541.28 602.50 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 590.20 Tm
+(Ethan Miller) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 193.58 590.20 Tm
+(3) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 250.58 590.20 Tm
+(3) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 355.56 590.20 Tm
+($278.24) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 395.00 590.20 Tm
+(High-value buyer) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 582.80 m 541.28 582.80 l S
+0.950 0.960 0.970 rg
+54.00 563.10 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 570.50 Tm
+(Fatima Noor) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 193.58 570.50 Tm
+(3) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 250.58 570.50 Tm
+(3) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 355.56 570.50 Tm
+($114.48) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 395.00 570.50 Tm
+(High-value buyer) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 563.10 m 541.28 563.10 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 550.80 Tm
+(Gabriel Silva) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 193.58 550.80 Tm
+(2) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 250.58 550.80 Tm
+(2) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 360.40 550.80 Tm
+($94.49) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 395.00 550.80 Tm
+(Moderate buyer) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 543.40 m 541.28 543.40 l S
+0.950 0.960 0.970 rg
+54.00 523.70 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 531.10 Tm
+(Hana Sato) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 193.58 531.10 Tm
+(3) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 250.58 531.10 Tm
+(3) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 355.56 531.10 Tm
+($249.93) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 395.00 531.10 Tm
+(High-value buyer) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 523.70 m 541.28 523.70 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 511.40 Tm
+(Isabella Cruz) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 193.58 511.40 Tm
+(2) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 250.58 511.40 Tm
+(2) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 360.40 511.40 Tm
+($34.98) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 395.00 511.40 Tm
+(Low-value buyer) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 504.00 m 541.28 504.00 l S
+0.950 0.960 0.970 rg
+54.00 484.30 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 491.70 Tm
+(Jonas Weber) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 193.58 491.70 Tm
+(2) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 250.58 491.70 Tm
+(2) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 360.40 491.70 Tm
+($74.49) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 395.00 491.70 Tm
+(Moderate buyer) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 484.30 m 541.28 484.30 l S
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 465.50 Tm
+(The highest-spending customer is Aarav Sharma at $1,018.98. The classification counts are: 7 high-value) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 451.50 Tm
+(buyers, 2 moderate-value buyers, and 1 low-value buyer.) Tj
+ET
+0.090 0.180 0.320 rg
+54.00 421.60 487.28 19.70 re f
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 58.00 429.00 Tm
+(Classification) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 278.00 429.00 Tm
+(Customers) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 398.00 429.00 Tm
+(Share of customers) Tj
+ET
+0.720 0.740 0.780 RG
+0.5 w 54.00 421.60 m 541.28 421.60 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 409.30 Tm
+(High-value buyer) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 331.58 409.30 Tm
+(7) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 512.62 409.30 Tm
+(70.0%) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 401.90 m 541.28 401.90 l S
+0.950 0.960 0.970 rg
+54.00 382.20 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 389.60 Tm
+(Moderate buyer) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 331.58 389.60 Tm
+(2) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 512.62 389.60 Tm
+(20.0%) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 382.20 m 541.28 382.20 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 369.90 Tm
+(Low-value buyer) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 331.58 369.90 Tm
+(1) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 512.62 369.90 Tm
+(10.0%) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 362.50 m 541.28 362.50 l S
+0.960 0.970 0.990 rg
+54.00 342.80 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 58.00 350.20 Tm
+(Total) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 328.99 350.20 Tm
+(10) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 506.75 350.20 Tm
+(100.0%) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 342.80 m 541.28 342.80 l S
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 324.80 Tm
+(4.2 Revenue by product category) Tj
+ET
+0.090 0.180 0.320 rg
+54.00 290.10 487.28 19.70 re f
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 58.00 297.50 Tm
+(Category) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 154.00 297.50 Tm
+(Orders) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 202.00 297.50 Tm
+(Revenue) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 302.00 297.50 Tm
+(Avg / order) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 407.00 297.50 Tm
+(Share) Tj
+ET
+0.720 0.740 0.780 RG
+0.5 w 54.00 290.10 m 541.28 290.10 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 277.80 Tm
+(Electronics) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 171.58 277.80 Tm
+(6) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 255.30 277.80 Tm
+($2,058.46) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 367.56 277.80 Tm
+($343.08) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 512.62 277.80 Tm
+(70.0%) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 270.40 m 541.28 270.40 l S
+0.950 0.960 0.970 rg
+54.00 250.70 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 258.10 Tm
+(Clothing) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 171.58 258.10 Tm
+(8) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 262.56 258.10 Tm
+($438.86) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 372.40 258.10 Tm
+($54.86) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 512.62 258.10 Tm
+(14.9%) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 250.70 m 541.28 250.70 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 238.40 Tm
+(Books) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 171.58 238.40 Tm
+(4) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 262.56 238.40 Tm
+($168.98) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 372.40 238.40 Tm
+($42.24) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 517.45 238.40 Tm
+(5.7%) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 231.00 m 541.28 231.00 l S
+0.950 0.960 0.970 rg
+54.00 211.30 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 218.70 Tm
+(Home) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 171.58 218.70 Tm
+(3) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 262.56 218.70 Tm
+($167.75) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 372.40 218.70 Tm
+($55.92) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 517.45 218.70 Tm
+(5.7%) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 211.30 m 541.28 211.30 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 199.00 Tm
+(Sports) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 171.58 199.00 Tm
+(5) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 262.56 199.00 Tm
+($104.95) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 372.40 199.00 Tm
+($20.99) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 517.45 199.00 Tm
+(3.6%) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 191.60 m 541.28 191.60 l S
+0.960 0.970 0.990 rg
+54.00 171.90 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 58.00 179.30 Tm
+(Total) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 168.99 179.30 Tm
+(26) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 253.95 179.30 Tm
+($2,939.00) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 366.46 179.30 Tm
+($113.04) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 506.75 179.30 Tm
+(100.0%) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 171.90 m 541.28 171.90 l S
+0.820 0.840 0.870 RG
+0.6 w 54.00 50.00 m 541.28 50.00 l S
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 284.96 34.00 Tm
+(Page 5) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 54.00 34.00 Tm
+(Course-End Project | Fictional dataset) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 411.45 34.00 Tm
+(Revenue analysis, not profit analysis) Tj
+ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 8946 >>
+stream
+0.380 0.400 0.440 rg
+BT
+/F2 7.5 Tf
+1 0 0 1 54.00 807.89 Tm
+(ANALYZING CUSTOMER ORDERS USING PYTHON) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F2 7.5 Tf
+1 0 0 1 416.21 807.89 Tm
+(COURSE-END PROJECT REPORT) Tj
+ET
+0.780 0.800 0.840 RG
+0.6 w 54.00 799.89 m 541.28 799.89 l S
+0.380 0.400 0.440 rg
+BT
+/F3 8.6 Tf
+1 0 0 1 54.00 764.00 Tm
+(Figure 1. Revenue by product category \(US dollars\)) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.6 Tf
+1 0 0 1 54.00 734.00 Tm
+(Electronics) Tj
+ET
+0.920 0.940 0.970 rg
+146.00 733.00 280.00 11.00 re f
+0.090 0.180 0.320 rg
+146.00 733.00 280.00 11.00 re f
+0.090 0.180 0.320 rg
+BT
+/F2 8.6 Tf
+1 0 0 1 434.00 734.00 Tm
+($2,058.46) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.6 Tf
+1 0 0 1 54.00 715.00 Tm
+(Clothing) Tj
+ET
+0.920 0.940 0.970 rg
+146.00 714.00 280.00 11.00 re f
+0.090 0.180 0.320 rg
+146.00 714.00 59.70 11.00 re f
+0.090 0.180 0.320 rg
+BT
+/F2 8.6 Tf
+1 0 0 1 434.00 715.00 Tm
+($438.86) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.6 Tf
+1 0 0 1 54.00 696.00 Tm
+(Books) Tj
+ET
+0.920 0.940 0.970 rg
+146.00 695.00 280.00 11.00 re f
+0.090 0.180 0.320 rg
+146.00 695.00 22.99 11.00 re f
+0.090 0.180 0.320 rg
+BT
+/F2 8.6 Tf
+1 0 0 1 434.00 696.00 Tm
+($168.98) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.6 Tf
+1 0 0 1 54.00 677.00 Tm
+(Home) Tj
+ET
+0.920 0.940 0.970 rg
+146.00 676.00 280.00 11.00 re f
+0.090 0.180 0.320 rg
+146.00 676.00 22.82 11.00 re f
+0.090 0.180 0.320 rg
+BT
+/F2 8.6 Tf
+1 0 0 1 434.00 677.00 Tm
+($167.75) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.6 Tf
+1 0 0 1 54.00 658.00 Tm
+(Sports) Tj
+ET
+0.920 0.940 0.970 rg
+146.00 657.00 280.00 11.00 re f
+0.090 0.180 0.320 rg
+146.00 657.00 14.28 11.00 re f
+0.090 0.180 0.320 rg
+BT
+/F2 8.6 Tf
+1 0 0 1 434.00 658.00 Tm
+($104.95) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 632.00 Tm
+(4.3 Unique products and categories) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 606.20 Tm
+(The dataset contains 5 unique categories: Books, Clothing, Electronics, Home, Sports. It contains 17 unique) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 592.20 Tm
+(products: Blender, Coffee Maker, Data Science Handbook, Desk Lamp, Headphones, Jacket, Jeans,) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 578.20 Tm
+(Keyboard, Laptop, Python Guide, Scarf, Smartphone, Smartwatch, Sneakers, T-Shirt, Water Bottle, Yoga) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 564.20 Tm
+(Mat.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 543.20 Tm
+(The set-based extraction guarantees that repeated product names are listed only once, even when a product) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 529.20 Tm
+(appears in multiple orders.) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 509.00 Tm
+(4.4 Product purchase frequency) Tj
+ET
+0.090 0.180 0.320 rg
+54.00 474.30 487.28 19.70 re f
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 58.00 481.70 Tm
+(Product) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 258.00 481.70 Tm
+(Category) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 418.00 481.70 Tm
+(Times purchased) Tj
+ET
+0.720 0.740 0.780 RG
+0.5 w 54.00 474.30 m 541.28 474.30 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 462.00 Tm
+(Water Bottle) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 258.00 462.00 Tm
+(Sports) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 475.22 462.00 Tm
+(3) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 454.60 m 541.28 454.60 l S
+0.950 0.960 0.970 rg
+54.00 434.90 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 442.30 Tm
+(Data Science Handbook) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 258.00 442.30 Tm
+(Books) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 475.22 442.30 Tm
+(2) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 434.90 m 541.28 434.90 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 422.60 Tm
+(Headphones) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 258.00 422.60 Tm
+(Electronics) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 475.22 422.60 Tm
+(2) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 415.20 m 541.28 415.20 l S
+0.950 0.960 0.970 rg
+54.00 395.50 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 402.90 Tm
+(Jacket) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 258.00 402.90 Tm
+(Clothing) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 475.22 402.90 Tm
+(2) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 395.50 m 541.28 395.50 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 383.20 Tm
+(Jeans) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 258.00 383.20 Tm
+(Clothing) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 475.22 383.20 Tm
+(2) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 375.80 m 541.28 375.80 l S
+0.950 0.960 0.970 rg
+54.00 356.10 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 363.50 Tm
+(Python Guide) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 258.00 363.50 Tm
+(Books) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 475.22 363.50 Tm
+(2) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 356.10 m 541.28 356.10 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 343.80 Tm
+(Scarf) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 258.00 343.80 Tm
+(Clothing) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 475.22 343.80 Tm
+(2) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 336.40 m 541.28 336.40 l S
+0.950 0.960 0.970 rg
+54.00 316.70 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 324.10 Tm
+(Yoga Mat) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 258.00 324.10 Tm
+(Sports) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 475.22 324.10 Tm
+(2) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 316.70 m 541.28 316.70 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 304.40 Tm
+(Blender) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 258.00 304.40 Tm
+(Home) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 475.22 304.40 Tm
+(1) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 297.00 m 541.28 297.00 l S
+0.950 0.960 0.970 rg
+54.00 277.30 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 284.70 Tm
+(Coffee Maker) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 258.00 284.70 Tm
+(Home) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 475.22 284.70 Tm
+(1) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 277.30 m 541.28 277.30 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 265.00 Tm
+(Desk Lamp) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 258.00 265.00 Tm
+(Home) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 475.22 265.00 Tm
+(1) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 257.60 m 541.28 257.60 l S
+0.950 0.960 0.970 rg
+54.00 237.90 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 245.30 Tm
+(Keyboard) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 258.00 245.30 Tm
+(Electronics) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 475.22 245.30 Tm
+(1) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 237.90 m 541.28 237.90 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 225.60 Tm
+(Laptop) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 258.00 225.60 Tm
+(Electronics) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 475.22 225.60 Tm
+(1) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 218.20 m 541.28 218.20 l S
+0.950 0.960 0.970 rg
+54.00 198.50 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 205.90 Tm
+(Smartphone) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 258.00 205.90 Tm
+(Electronics) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 475.22 205.90 Tm
+(1) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 198.50 m 541.28 198.50 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 186.20 Tm
+(Smartwatch) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 258.00 186.20 Tm
+(Electronics) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 475.22 186.20 Tm
+(1) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 178.80 m 541.28 178.80 l S
+0.950 0.960 0.970 rg
+54.00 159.10 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 166.50 Tm
+(Sneakers) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 258.00 166.50 Tm
+(Clothing) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 475.22 166.50 Tm
+(1) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 159.10 m 541.28 159.10 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 146.80 Tm
+(T-Shirt) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 258.00 146.80 Tm
+(Clothing) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 475.22 146.80 Tm
+(1) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 139.40 m 541.28 139.40 l S
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 120.60 Tm
+(Water Bottle is the most frequently purchased product with 3 orders. The next group contains several) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 106.60 Tm
+(products purchased twice each. The result is sorted alphabetically within equal counts.) Tj
+ET
+0.820 0.840 0.870 RG
+0.6 w 54.00 50.00 m 541.28 50.00 l S
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 284.96 34.00 Tm
+(Page 6) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 54.00 34.00 Tm
+(Course-End Project | Fictional dataset) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 411.45 34.00 Tm
+(Revenue analysis, not profit analysis) Tj
+ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 7474 >>
+stream
+0.380 0.400 0.440 rg
+BT
+/F2 7.5 Tf
+1 0 0 1 54.00 807.89 Tm
+(ANALYZING CUSTOMER ORDERS USING PYTHON) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F2 7.5 Tf
+1 0 0 1 416.21 807.89 Tm
+(COURSE-END PROJECT REPORT) Tj
+ET
+0.780 0.800 0.840 RG
+0.6 w 54.00 799.89 m 541.28 799.89 l S
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 762.00 Tm
+(4.5 Top three customers) Tj
+ET
+0.090 0.180 0.320 rg
+54.00 727.30 487.28 19.70 re f
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 58.00 734.70 Tm
+(Rank) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 110.00 734.70 Tm
+(Customer) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 300.00 734.70 Tm
+(Total spending) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 425.00 734.70 Tm
+(Share of revenue) Tj
+ET
+0.720 0.740 0.780 RG
+0.5 w 54.00 727.30 m 541.28 727.30 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 77.58 715.00 Tm
+(1) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 110.00 715.00 Tm
+(Aarav Sharma) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 378.30 715.00 Tm
+($1,018.98) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 512.62 715.00 Tm
+(34.7%) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 707.60 m 541.28 707.60 l S
+0.950 0.960 0.970 rg
+54.00 687.90 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 77.58 695.30 Tm
+(2) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 110.00 695.30 Tm
+(Chen Wei) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 385.56 695.30 Tm
+($779.49) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 512.62 695.30 Tm
+(26.5%) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 687.90 m 541.28 687.90 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 77.58 675.60 Tm
+(3) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 110.00 675.60 Tm
+(Ethan Miller) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 385.56 675.60 Tm
+($278.24) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 517.45 675.60 Tm
+(9.5%) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 668.20 m 541.28 668.20 l S
+0.380 0.400 0.440 rg
+BT
+/F3 9.0 Tf
+1 0 0 1 54.00 649.40 Tm
+(Tie rule: higher spending ranks first; equal spending is ordered alphabetically by customer name.) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 629.20 Tm
+(4.6 Cross-category purchasing) Tj
+ET
+0.090 0.180 0.320 rg
+54.00 594.50 487.28 19.70 re f
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 58.00 601.90 Tm
+(Category) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 158.00 601.90 Tm
+(Customers) Tj
+ET
+0.720 0.740 0.780 RG
+0.5 w 54.00 594.50 m 541.28 594.50 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 582.20 Tm
+(Books) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 158.00 582.20 Tm
+(Aarav Sharma, Diana Okafor, Fatima Noor, Gabriel Silva) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 574.80 m 541.28 574.80 l S
+0.950 0.960 0.970 rg
+54.00 555.10 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 562.50 Tm
+(Clothing) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 158.00 562.50 Tm
+(Bianca Rossi, Ethan Miller, Fatima Noor, Hana Sato, Isabella Cruz, Jonas Weber) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 555.10 m 541.28 555.10 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 542.80 Tm
+(Electronics) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 158.00 542.80 Tm
+(Aarav Sharma, Chen Wei, Ethan Miller, Gabriel Silva, Hana Sato) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 535.40 m 541.28 535.40 l S
+0.950 0.960 0.970 rg
+54.00 515.70 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 523.10 Tm
+(Home) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 158.00 523.10 Tm
+(Aarav Sharma, Diana Okafor, Ethan Miller) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 515.70 m 541.28 515.70 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 503.40 Tm
+(Sports) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 158.00 503.40 Tm
+(Diana Okafor, Fatima Noor, Hana Sato, Isabella Cruz, Jonas Weber) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 496.00 m 541.28 496.00 l S
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 477.20 Tm
+(8 customers purchased from two or more categories: Aarav Sharma, Diana Okafor, Ethan Miller, Fatima Noor,) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 463.20 Tm
+(Gabriel Silva, Hana Sato, Isabella Cruz, Jonas Weber.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 442.20 Tm
+(Set intersection shows that 2 customers purchased both electronics and clothing: Ethan Miller, Hana Sato.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 428.20 Tm
+(This is a smaller group than the set of electronics buyers \(5 customers\) or clothing buyers \(6 customers\).) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 15 Tf
+1 0 0 1 54.00 398.00 Tm
+(5. Analysis and Discussion) Tj
+ET
+0.820 0.380 0.100 RG
+1.4 w 54.00 390.00 m 541.28 390.00 l S
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 362.00 Tm
+(5.1 Revenue concentration) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 336.20 Tm
+(Revenue is concentrated in electronics. The category generated $2,058.46 from 6 orders, which is 70.0% of) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 322.20 Tm
+(total revenue. Its average revenue per order is $343.08. Clothing has more orders \(8\) but much lower revenue) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 308.20 Tm
+(per order, so order count alone is not a measure of business value.) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 288.00 Tm
+(5.2 Customer value concentration) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 262.20 Tm
+(7 of 10 customers are high-value buyers and generate $2,735.04, or 93.1% of revenue. The top three) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 248.20 Tm
+(customers alone generate $2,076.71, or 70.7% of revenue. This concentration means that losing a small) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 234.20 Tm
+(number of key customers could have a disproportionate effect on revenue.) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 214.00 Tm
+(5.3 Frequency versus value) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 188.20 Tm
+(Water Bottle is purchased 3 times, more than any other product, but it is a low-priced item. High purchase) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 174.20 Tm
+(frequency does not automatically imply high revenue. The analysis therefore reports frequency and revenue) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 160.20 Tm
+(separately instead of treating the most frequent product as the most valuable product.) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 140.00 Tm
+(5.4 Cross-selling opportunity) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 114.20 Tm
+(8 of 10 customers already buy from multiple categories, so multi-category shopping is common. However,) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 100.20 Tm
+(only 2 of 5 electronics buyers also buy clothing. This gap suggests that clothing promotions aimed at) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 86.20 Tm
+(electronics customers could increase cross-category purchases. The result is descriptive: it identifies an) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 72.20 Tm
+(association, not proof that a promotion would cause additional sales.) Tj
+ET
+0.820 0.840 0.870 RG
+0.6 w 54.00 50.00 m 541.28 50.00 l S
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 284.96 34.00 Tm
+(Page 7) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 54.00 34.00 Tm
+(Course-End Project | Fictional dataset) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 411.45 34.00 Tm
+(Revenue analysis, not profit analysis) Tj
+ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 6662 >>
+stream
+0.380 0.400 0.440 rg
+BT
+/F2 7.5 Tf
+1 0 0 1 54.00 807.89 Tm
+(ANALYZING CUSTOMER ORDERS USING PYTHON) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F2 7.5 Tf
+1 0 0 1 416.21 807.89 Tm
+(COURSE-END PROJECT REPORT) Tj
+ET
+0.780 0.800 0.840 RG
+0.6 w 54.00 799.89 m 541.28 799.89 l S
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 762.00 Tm
+(5.5 Revenue is not profit) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 736.20 Tm
+(All monetary results in this report are revenue, calculated from selling prices. The dataset does not contain) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 722.20 Tm
+(product cost, operating expenses, discounts, returns, taxes, or shipping charges. A high-revenue category or) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 708.20 Tm
+(customer is therefore not necessarily the most profitable one, and no profit or margin claim is made.) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 15 Tf
+1 0 0 1 54.00 678.00 Tm
+(6. Business Insights and Recommendations) Tj
+ET
+0.820 0.380 0.100 RG
+1.4 w 54.00 670.00 m 541.28 670.00 l S
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 642.00 Tm
+(6.1 Evidence-based insights) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 616.70 Tm
+(1.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 616.70 Tm
+(Electronics is the leading category at $2,058.46, contributing 70.0% of total revenue.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 601.20 Tm
+(2.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 601.20 Tm
+(7 high-value customers generate 93.1% of revenue, while the top three customers generate 70.7%.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 585.70 Tm
+(3.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 585.70 Tm
+(Water Bottle is the most frequently purchased product \(3 orders\) but is low-priced, so frequency and revenue) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 572.20 Tm
+(tell different stories.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 556.70 Tm
+(4.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 556.70 Tm
+(8 of 10 customers buy from multiple categories, indicating that cross-category baskets are already common.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 541.20 Tm
+(5.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 541.20 Tm
+(Only 2 of 5 electronics buyers also buy clothing, leaving room for targeted cross-selling.) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 526.00 Tm
+(6.2 Practical recommendations) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 500.70 Tm
+(1.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 500.70 Tm
+(Prioritize retention and loyalty benefits for high-value and top-spending customers, because a small group) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 487.20 Tm
+(contributes most revenue.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 471.70 Tm
+(2.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 471.70 Tm
+(Bundle low-priced, frequently purchased items such as Water Bottle with higher-value purchases to raise) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 458.20 Tm
+(average order value without discounting core products.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 442.70 Tm
+(3.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 442.70 Tm
+(Create targeted clothing promotions for electronics buyers, since most electronics buyers have not yet) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 429.20 Tm
+(purchased clothing.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 413.70 Tm
+(4.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 413.70 Tm
+(Encourage multi-category baskets with category-based loyalty rewards, because most customers already) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 400.20 Tm
+(shop across categories.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 384.70 Tm
+(5.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 384.70 Tm
+(Collect product cost and operating expense data before making profit, margin, or pricing decisions.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 369.20 Tm
+(6.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 369.20 Tm
+(Track orders over time in a future version so that seasonal trends and changes in customer behavior can be) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 355.70 Tm
+(measured.) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 15 Tf
+1 0 0 1 54.00 330.50 Tm
+(7. Limitations) Tj
+ET
+0.820 0.380 0.100 RG
+1.4 w 54.00 322.50 m 541.28 322.50 l S
+0.820 0.380 0.100 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 56.00 294.20 Tm
+(-) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 68.00 294.20 Tm
+(The dataset is fictional and small \(10 customers and 26 orders\), so the results cannot be generalized to a real) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 68.00 280.70 Tm
+(business.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 56.00 265.20 Tm
+(-) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 68.00 265.20 Tm
+(There are no dates in the dataset, so time-based trends, seasonality, and customer retention over time cannot) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 68.00 251.70 Tm
+(be analyzed.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 56.00 236.20 Tm
+(-) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 68.00 236.20 Tm
+(There is no product cost data, so revenue is reported instead of profit or margin.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 56.00 220.70 Tm
+(-) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 68.00 220.70 Tm
+(Discounts, returns, refunds, taxes, and shipping charges are not modeled, so order prices are treated as final) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 68.00 207.20 Tm
+(selling prices.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 56.00 191.70 Tm
+(-) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 68.00 191.70 Tm
+(The analysis is descriptive. It identifies patterns and associations but does not prove cause-and-effect) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 68.00 178.20 Tm
+(relationships.) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 56.00 162.70 Tm
+(-) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 68.00 162.70 Tm
+(The rankings are deterministic and tie-broken by name, but no statistical significance testing is performed.) Tj
+ET
+0.820 0.840 0.870 RG
+0.6 w 54.00 50.00 m 541.28 50.00 l S
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 284.96 34.00 Tm
+(Page 8) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 54.00 34.00 Tm
+(Course-End Project | Fictional dataset) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 411.45 34.00 Tm
+(Revenue analysis, not profit analysis) Tj
+ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 24 0 R >>
+endobj
+24 0 obj
+<< /Length 5280 >>
+stream
+0.380 0.400 0.440 rg
+BT
+/F2 7.5 Tf
+1 0 0 1 54.00 807.89 Tm
+(ANALYZING CUSTOMER ORDERS USING PYTHON) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F2 7.5 Tf
+1 0 0 1 416.21 807.89 Tm
+(COURSE-END PROJECT REPORT) Tj
+ET
+0.780 0.800 0.840 RG
+0.6 w 54.00 799.89 m 541.28 799.89 l S
+0.090 0.180 0.320 rg
+BT
+/F2 15 Tf
+1 0 0 1 54.00 752.00 Tm
+(8. Conclusion) Tj
+ET
+0.820 0.380 0.100 RG
+1.4 w 54.00 744.00 m 541.28 744.00 l S
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 715.20 Tm
+(This project demonstrates how Python's built-in data structures can support a complete customer-order) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 701.20 Tm
+(analysis. Lists and tuples store the records, dictionaries support aggregation and record retrieval, sets identify) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 687.20 Tm
+(unique items and category membership, and sorting produces consistent rankings. The analysis found) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 673.20 Tm
+($2,939.00 in total revenue, with electronics contributing 70.0% and high-value customers contributing 93.1%.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 652.20 Tm
+(The results support practical actions such as retaining high-value customers, bundling frequently purchased) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 638.20 Tm
+(low-priced items, and targeting clothing promotions at electronics buyers. At the same time, the limitations are) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 624.20 Tm
+(important: the dataset is fictional and small, and without cost data the project can measure revenue but not) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 610.20 Tm
+(profit. Overall, the project meets its objective of combining beginner-friendly Python with clear,) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 10 Tf
+1 0 0 1 54.00 596.20 Tm
+(evidence-based business reporting.) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 576.00 Tm
+(Summary of key results) Tj
+ET
+0.090 0.180 0.320 rg
+54.00 541.30 487.28 19.70 re f
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 58.00 548.70 Tm
+(Measure) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.7 Tf
+1 0 0 1 248.00 548.70 Tm
+(Result) Tj
+ET
+0.720 0.740 0.780 RG
+0.5 w 54.00 541.30 m 541.28 541.30 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 529.00 Tm
+(Total revenue) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 248.00 529.00 Tm
+($2,939.00) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 521.60 m 541.28 521.60 l S
+0.950 0.960 0.970 rg
+54.00 501.90 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 509.30 Tm
+(Highest-revenue category) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 248.00 509.30 Tm
+(Electronics \($2,058.46, 70.0%\)) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 501.90 m 541.28 501.90 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 489.60 Tm
+(High-value customers) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 248.00 489.60 Tm
+(7 of 10 \(93.1% of revenue\)) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 482.20 m 541.28 482.20 l S
+0.950 0.960 0.970 rg
+54.00 462.50 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 469.90 Tm
+(Top three customers) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 248.00 469.90 Tm
+(Aarav Sharma, Chen Wei, Ethan Miller \(70.7% of revenue\)) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 462.50 m 541.28 462.50 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 450.20 Tm
+(Multi-category customers) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 248.00 450.20 Tm
+(8 of 10) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 442.80 m 541.28 442.80 l S
+0.950 0.960 0.970 rg
+54.00 423.10 487.28 19.70 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 430.50 Tm
+(Electronics and clothing buyers) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 248.00 430.50 Tm
+(2 of 5 electronics buyers) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 423.10 m 541.28 423.10 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 58.00 410.80 Tm
+(Average order value) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.7 Tf
+1 0 0 1 248.00 410.80 Tm
+($113.04) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 403.40 m 541.28 403.40 l S
+0.090 0.180 0.320 rg
+BT
+/F2 11.2 Tf
+1 0 0 1 54.00 385.40 Tm
+(References) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 360.10 Tm
+(1.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 360.10 Tm
+(Python Software Foundation. The Python Tutorial: Data Structures.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 346.60 Tm
+(https://docs.python.org/3/tutorial/datastructures.html) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 331.10 Tm
+(2.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 331.10 Tm
+(Python Software Foundation. Built-in Types. https://docs.python.org/3/library/stdtypes.html) Tj
+ET
+0.820 0.380 0.100 rg
+BT
+/F2 9.6 Tf
+1 0 0 1 56.00 315.60 Tm
+(3.) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.6 Tf
+1 0 0 1 76.00 315.60 Tm
+(Python Software Foundation. Sorting HOW TO. https://docs.python.org/3/howto/sorting.html) Tj
+ET
+0.820 0.840 0.870 RG
+0.6 w 54.00 50.00 m 541.28 50.00 l S
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 284.96 34.00 Tm
+(Page 9) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 54.00 34.00 Tm
+(Course-End Project | Fictional dataset) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 411.45 34.00 Tm
+(Revenue analysis, not profit analysis) Tj
+ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 13898 >>
+stream
+0.380 0.400 0.440 rg
+BT
+/F2 7.5 Tf
+1 0 0 1 54.00 807.89 Tm
+(ANALYZING CUSTOMER ORDERS USING PYTHON) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F2 7.5 Tf
+1 0 0 1 416.21 807.89 Tm
+(COURSE-END PROJECT REPORT) Tj
+ET
+0.780 0.800 0.840 RG
+0.6 w 54.00 799.89 m 541.28 799.89 l S
+0.090 0.180 0.320 rg
+BT
+/F2 15 Tf
+1 0 0 1 54.00 752.00 Tm
+(Appendix A: Full Order Dataset) Tj
+ET
+0.820 0.380 0.100 RG
+1.4 w 54.00 744.00 m 541.28 744.00 l S
+0.120 0.120 0.140 rg
+BT
+/F1 9.4 Tf
+1 0 0 1 54.00 715.20 Tm
+(The table below lists every order used in the analysis. Each row is one order tuple from main.py. Orders are counted) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 9.4 Tf
+1 0 0 1 54.00 701.20 Tm
+(once in all revenue calculations.) Tj
+ET
+0.090 0.180 0.320 rg
+54.00 671.80 487.28 19.20 re f
+1.000 1.000 1.000 rg
+BT
+/F2 8.2 Tf
+1 0 0 1 58.00 679.20 Tm
+(#) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.2 Tf
+1 0 0 1 88.00 679.20 Tm
+(Customer) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.2 Tf
+1 0 0 1 208.00 679.20 Tm
+(Product) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.2 Tf
+1 0 0 1 368.00 679.20 Tm
+(Category) Tj
+ET
+1.000 1.000 1.000 rg
+BT
+/F2 8.2 Tf
+1 0 0 1 463.00 679.20 Tm
+(Price) Tj
+ET
+0.720 0.740 0.780 RG
+0.5 w 54.00 671.80 m 541.28 671.80 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 66.72 660.00 Tm
+(1) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 660.00 Tm
+(Aarav Sharma) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 660.00 Tm
+(Laptop) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 660.00 Tm
+(Electronics) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 507.65 660.00 Tm
+($899.99) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 652.60 m 541.28 652.60 l S
+0.950 0.960 0.970 rg
+54.00 633.40 487.28 19.20 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 66.72 640.80 Tm
+(2) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 640.80 Tm
+(Aarav Sharma) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 640.80 Tm
+(Python Guide) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 640.80 Tm
+(Books) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 640.80 Tm
+($39.99) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 633.40 m 541.28 633.40 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 66.72 621.60 Tm
+(3) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 621.60 Tm
+(Aarav Sharma) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 621.60 Tm
+(Coffee Maker) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 621.60 Tm
+(Home) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 621.60 Tm
+($79.00) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 614.20 m 541.28 614.20 l S
+0.950 0.960 0.970 rg
+54.00 595.00 487.28 19.20 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 66.72 602.40 Tm
+(4) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 602.40 Tm
+(Bianca Rossi) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 602.40 Tm
+(Jacket) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 602.40 Tm
+(Clothing) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 602.40 Tm
+($89.95) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 595.00 m 541.28 595.00 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 66.72 583.20 Tm
+(5) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 583.20 Tm
+(Bianca Rossi) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 583.20 Tm
+(Sneakers) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 583.20 Tm
+(Clothing) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 583.20 Tm
+($74.99) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 575.80 m 541.28 575.80 l S
+0.950 0.960 0.970 rg
+54.00 556.60 487.28 19.20 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 66.72 564.00 Tm
+(6) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 564.00 Tm
+(Bianca Rossi) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 564.00 Tm
+(Scarf) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 564.00 Tm
+(Clothing) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 564.00 Tm
+($19.99) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 556.60 m 541.28 556.60 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 66.72 544.80 Tm
+(7) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 544.80 Tm
+(Chen Wei) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 544.80 Tm
+(Smartphone) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 544.80 Tm
+(Electronics) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 507.65 544.80 Tm
+($649.50) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 537.40 m 541.28 537.40 l S
+0.950 0.960 0.970 rg
+54.00 518.20 487.28 19.20 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 66.72 525.60 Tm
+(8) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 525.60 Tm
+(Chen Wei) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 525.60 Tm
+(Headphones) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 525.60 Tm
+(Electronics) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 507.65 525.60 Tm
+($129.99) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 518.20 m 541.28 518.20 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 66.72 506.40 Tm
+(9) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 506.40 Tm
+(Diana Okafor) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 506.40 Tm
+(Desk Lamp) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 506.40 Tm
+(Home) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 506.40 Tm
+($34.50) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 499.00 m 541.28 499.00 l S
+0.950 0.960 0.970 rg
+54.00 479.80 487.28 19.20 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 64.44 487.20 Tm
+(10) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 487.20 Tm
+(Diana Okafor) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 487.20 Tm
+(Yoga Mat) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 487.20 Tm
+(Sports) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 487.20 Tm
+($29.99) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 479.80 m 541.28 479.80 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 64.44 468.00 Tm
+(11) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 468.00 Tm
+(Diana Okafor) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 468.00 Tm
+(Data Science Handbook) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 468.00 Tm
+(Books) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 468.00 Tm
+($44.50) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 460.60 m 541.28 460.60 l S
+0.950 0.960 0.970 rg
+54.00 441.40 487.28 19.20 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 64.44 448.80 Tm
+(12) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 448.80 Tm
+(Ethan Miller) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 448.80 Tm
+(Blender) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 448.80 Tm
+(Home) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 448.80 Tm
+($54.25) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 441.40 m 541.28 441.40 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 64.44 429.60 Tm
+(13) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 429.60 Tm
+(Ethan Miller) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 429.60 Tm
+(T-Shirt) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 429.60 Tm
+(Clothing) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 429.60 Tm
+($24.99) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 422.20 m 541.28 422.20 l S
+0.950 0.960 0.970 rg
+54.00 403.00 487.28 19.20 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 64.44 410.40 Tm
+(14) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 410.40 Tm
+(Ethan Miller) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 410.40 Tm
+(Smartwatch) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 410.40 Tm
+(Electronics) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 507.65 410.40 Tm
+($199.00) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 403.00 m 541.28 403.00 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 64.44 391.20 Tm
+(15) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 391.20 Tm
+(Fatima Noor) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 391.20 Tm
+(Python Guide) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 391.20 Tm
+(Books) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 391.20 Tm
+($39.99) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 383.80 m 541.28 383.80 l S
+0.950 0.960 0.970 rg
+54.00 364.60 487.28 19.20 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 64.44 372.00 Tm
+(16) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 372.00 Tm
+(Fatima Noor) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 372.00 Tm
+(Water Bottle) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 372.00 Tm
+(Sports) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 372.00 Tm
+($14.99) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 364.60 m 541.28 364.60 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 64.44 352.80 Tm
+(17) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 352.80 Tm
+(Fatima Noor) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 352.80 Tm
+(Jeans) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 352.80 Tm
+(Clothing) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 352.80 Tm
+($59.50) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 345.40 m 541.28 345.40 l S
+0.950 0.960 0.970 rg
+54.00 326.20 487.28 19.20 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 64.44 333.60 Tm
+(18) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 333.60 Tm
+(Gabriel Silva) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 333.60 Tm
+(Keyboard) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 333.60 Tm
+(Electronics) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 333.60 Tm
+($49.99) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 326.20 m 541.28 326.20 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 64.44 314.40 Tm
+(19) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 314.40 Tm
+(Gabriel Silva) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 314.40 Tm
+(Data Science Handbook) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 314.40 Tm
+(Books) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 314.40 Tm
+($44.50) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 307.00 m 541.28 307.00 l S
+0.950 0.960 0.970 rg
+54.00 287.80 487.28 19.20 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 64.44 295.20 Tm
+(20) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 295.20 Tm
+(Hana Sato) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 295.20 Tm
+(Headphones) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 295.20 Tm
+(Electronics) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 507.65 295.20 Tm
+($129.99) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 287.80 m 541.28 287.80 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 64.44 276.00 Tm
+(21) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 276.00 Tm
+(Hana Sato) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 276.00 Tm
+(Yoga Mat) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 276.00 Tm
+(Sports) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 276.00 Tm
+($29.99) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 268.60 m 541.28 268.60 l S
+0.950 0.960 0.970 rg
+54.00 249.40 487.28 19.20 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 64.44 256.80 Tm
+(22) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 256.80 Tm
+(Hana Sato) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 256.80 Tm
+(Jacket) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 256.80 Tm
+(Clothing) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 256.80 Tm
+($89.95) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 249.40 m 541.28 249.40 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 64.44 237.60 Tm
+(23) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 237.60 Tm
+(Isabella Cruz) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 237.60 Tm
+(Water Bottle) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 237.60 Tm
+(Sports) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 237.60 Tm
+($14.99) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 230.20 m 541.28 230.20 l S
+0.950 0.960 0.970 rg
+54.00 211.00 487.28 19.20 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 64.44 218.40 Tm
+(24) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 218.40 Tm
+(Isabella Cruz) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 218.40 Tm
+(Scarf) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 218.40 Tm
+(Clothing) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 218.40 Tm
+($19.99) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 211.00 m 541.28 211.00 l S
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 64.44 199.20 Tm
+(25) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 199.20 Tm
+(Jonas Weber) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 199.20 Tm
+(Jeans) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 199.20 Tm
+(Clothing) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 199.20 Tm
+($59.50) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 191.80 m 541.28 191.80 l S
+0.950 0.960 0.970 rg
+54.00 172.60 487.28 19.20 re f
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 64.44 180.00 Tm
+(26) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 88.00 180.00 Tm
+(Jonas Weber) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 208.00 180.00 Tm
+(Water Bottle) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 368.00 180.00 Tm
+(Sports) Tj
+ET
+0.120 0.120 0.140 rg
+BT
+/F1 8.2 Tf
+1 0 0 1 512.20 180.00 Tm
+($14.99) Tj
+ET
+0.860 0.870 0.890 RG
+0.4 w 54.00 172.60 m 541.28 172.60 l S
+0.090 0.180 0.320 rg
+BT
+/F2 9.2 Tf
+1 0 0 1 54.00 153.80 Tm
+(Dataset totals: 26 orders and $2,939.00 in revenue. The total is the sum of the Price column and matches the) Tj
+ET
+0.090 0.180 0.320 rg
+BT
+/F2 9.2 Tf
+1 0 0 1 54.00 139.80 Tm
+(customer-level and category-level totals.) Tj
+ET
+0.820 0.840 0.870 RG
+0.6 w 54.00 50.00 m 541.28 50.00 l S
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 282.74 34.00 Tm
+(Page 10) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 54.00 34.00 Tm
+(Course-End Project | Fictional dataset) Tj
+ET
+0.380 0.400 0.440 rg
+BT
+/F1 8 Tf
+1 0 0 1 411.45 34.00 Tm
+(Revenue analysis, not profit analysis) Tj
+ET
+endstream
+endobj
+xref
+0 27
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000184 00000 n 
+0000000281 00000 n 
+0000000383 00000 n 
+0000000488 00000 n 
+0000000664 00000 n 
+0000000816 00000 n 
+0000002964 00000 n 
+0000003117 00000 n 
+0000009728 00000 n 
+0000009882 00000 n 
+0000017272 00000 n 
+0000017426 00000 n 
+0000023164 00000 n 
+0000023318 00000 n 
+0000034604 00000 n 
+0000034758 00000 n 
+0000043757 00000 n 
+0000043911 00000 n 
+0000051438 00000 n 
+0000051592 00000 n 
+0000058307 00000 n 
+0000058461 00000 n 
+0000063794 00000 n 
+0000063948 00000 n 
+trailer
+<< /Size 27 /Root 1 0 R /Info 6 0 R >>
+startxref
+77900
+%%EOF

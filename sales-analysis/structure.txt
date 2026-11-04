@@ -1,0 +1,7 @@
+sales-analysis/
+├── data/
+│   └── AusApparalSales4thQrt2020.csv
+├── sales_analysis.ipynb
+├── README.md
+└── report/
+    └── sales-analysis-report.pdf

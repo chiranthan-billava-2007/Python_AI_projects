@@ -1,0 +1,507 @@
+#  LLM generated code for analyzing customer orders using Python. This code is designed to process a fictional dataset of customers, their orders, and product categories. It includes functions for validating data, calculating spending, classifying customers, and generating various summaries and insights.
+
+# List of customers.
+CUSTOMERS = [
+    "Aarav Sharma",
+    "Bianca Rossi",
+    "Chen Wei",
+    "Diana Okafor",
+    "Ethan Miller",
+    "Fatima Noor",
+    "Gabriel Silva",
+    "Hana Sato",
+    "Isabella Cruz",
+    "Jonas Weber",
+]
+
+# List of orders, each represented as a tuple containing customer name, product name, price, and category.
+ORDERS = [
+    ("Aarav Sharma", "Laptop", 899.99, "Electronics"),
+    ("Aarav Sharma", "Python Guide", 39.99, "Books"),
+    ("Aarav Sharma", "Coffee Maker", 79.00, "Home"),
+    ("Bianca Rossi", "Jacket", 89.95, "Clothing"),
+    ("Bianca Rossi", "Sneakers", 74.99, "Clothing"),
+    ("Bianca Rossi", "Scarf", 19.99, "Clothing"),
+    ("Chen Wei", "Smartphone", 649.50, "Electronics"),
+    ("Chen Wei", "Headphones", 129.99, "Electronics"),
+    ("Diana Okafor", "Desk Lamp", 34.50, "Home"),
+    ("Diana Okafor", "Yoga Mat", 29.99, "Sports"),
+    ("Diana Okafor", "Data Science Handbook", 44.50, "Books"),
+    ("Ethan Miller", "Blender", 54.25, "Home"),
+    ("Ethan Miller", "T-Shirt", 24.99, "Clothing"),
+    ("Ethan Miller", "Smartwatch", 199.00, "Electronics"),
+    ("Fatima Noor", "Python Guide", 39.99, "Books"),
+    ("Fatima Noor", "Water Bottle", 14.99, "Sports"),
+    ("Fatima Noor", "Jeans", 59.50, "Clothing"),
+    ("Gabriel Silva", "Keyboard", 49.99, "Electronics"),
+    ("Gabriel Silva", "Data Science Handbook", 44.50, "Books"),
+    ("Hana Sato", "Headphones", 129.99, "Electronics"),
+    ("Hana Sato", "Yoga Mat", 29.99, "Sports"),
+    ("Hana Sato", "Jacket", 89.95, "Clothing"),
+    ("Isabella Cruz", "Water Bottle", 14.99, "Sports"),
+    ("Isabella Cruz", "Scarf", 19.99, "Clothing"),
+    ("Jonas Weber", "Jeans", 59.50, "Clothing"),
+    ("Jonas Weber", "Water Bottle", 14.99, "Sports"),
+]
+
+# Dictionary mapping products to their respective categories.
+
+PRODUCT_CATEGORIES = {
+    "Laptop": "Electronics",
+    "Smartphone": "Electronics",
+    "Headphones": "Electronics",
+    "Smartwatch": "Electronics",
+    "Keyboard": "Electronics",
+    "Jacket": "Clothing",
+    "Sneakers": "Clothing",
+    "T-Shirt": "Clothing",
+    "Jeans": "Clothing",
+    "Scarf": "Clothing",
+    "Coffee Maker": "Home",
+    "Desk Lamp": "Home",
+    "Blender": "Home",
+    "Python Guide": "Books",
+    "Data Science Handbook": "Books",
+    "Yoga Mat": "Sports",
+    "Water Bottle": "Sports",
+}
+
+
+
+# Constants for customer classification based on spending.
+
+HIGH_VALUE = "High-value buyer"
+MODERATE_VALUE = "Moderate buyer"
+LOW_VALUE = "Low-value buyer"
+
+# Function to validate the integrity of the data.
+
+def validate_data(customers, orders, product_categories):
+    if len(customers) != len(set(customers)):
+        raise ValueError("Customer names must be unique.")
+
+    for customer, product, price, category in orders:
+        if customer not in customers:
+            raise ValueError(f"Unknown customer in order: {customer}")
+        if product not in product_categories:
+            raise ValueError(f"Unknown product in order: {product}")
+        if product_categories[product] != category:
+            raise ValueError(
+                f"Category mismatch for {product}: "
+                f"{category} != {product_categories[product]}"
+            )
+        if not isinstance(price, (int, float)) or price <= 0:
+            raise ValueError(f"Invalid price for {product}: {price}")
+
+# Function to build a mapping of customers to the products they have ordered.
+
+def build_customer_products(customers, orders):
+    
+    customer_products = {}
+    for customer in customers:
+        customer_products.update({customer: []})
+
+    for customer, product, price, category in orders:
+        customer_products.setdefault(customer, []).append(product)
+
+    return customer_products
+
+
+# Function to retrieve the list of products ordered by a specific customer.
+def get_customer_products(customer_products, customer):
+    return customer_products.get(customer, [])
+
+
+# Function to calculate total spending for each customer based on their orders.
+def calculate_customer_spending(customers, orders):
+    spending = {customer: 0.0 for customer in customers}
+
+    for customer, product, price, category in orders:
+        spending[customer] = spending.get(customer, 0.0) + price
+
+    return {customer: round(total, 2) for customer, total in spending.items()}
+
+# Function to classify customers based on their total spending.
+def classify_spending(total):
+    if total > 100.0:
+        return HIGH_VALUE
+    if total >= 50.0:
+        return MODERATE_VALUE
+    return LOW_VALUE
+
+# Function to calculate total revenue generated by each product category based on orders.
+def calculate_category_revenue(orders):
+    category_revenue = {}
+    for customer, product, price, category in orders:
+        category_revenue[category] = category_revenue.get(category, 0.0) + price
+
+    return {category: round(revenue, 2) for category, revenue in category_revenue.items()}
+
+# Function to count the number of orders placed in each product category.
+def count_orders_per_category(orders):
+    order_counts = {}
+    for customer, product, price, category in orders:
+        order_counts[category] = order_counts.get(category, 0) + 1
+    return order_counts
+
+
+# Function to get the set of unique products in the orders.
+def get_unique_products(orders):
+    return {product for customer, product, price, category in orders}
+
+
+# Function to get the set of unique product categories.
+def get_unique_categories(product_categories):
+    return set(product_categories.values())
+
+
+# Function to group customers by the product categories they purchased from.
+def build_customers_by_category(orders):
+    customers_by_category = {}
+    for customer, product, price, category in orders:
+        customers_by_category.setdefault(category, set()).add(customer)
+    return customers_by_category
+
+
+# Function to find customers who purchased electronics.
+def find_electronics_customers(orders):
+    electronics_orders = [
+        customer
+        for customer, product, price, category in orders
+        if category == "Electronics"
+    ]
+    return sorted(set(electronics_orders))
+
+
+# Function to find the customers with the highest total spending.
+def find_top_customers(spending, number_of_customers=3):
+    ranked = sorted(spending.items(), key=lambda item: (-item[1], item[0]))
+    return ranked[:number_of_customers]
+
+
+# Function to count how often each product was ordered.
+def count_product_frequency(orders):
+    frequency = {}
+    for customer, product, price, category in orders:
+        frequency[product] = frequency.get(product, 0) + 1
+    return frequency
+
+
+# Function to map each customer to the categories they purchased from.
+def build_customer_categories(orders):
+    customer_categories = {}
+    for customer, product, price, category in orders:
+        customer_categories.setdefault(customer, set()).add(category)
+    return customer_categories
+
+
+# Function to find customers who purchased from multiple categories.
+def find_multi_category_customers(customer_categories):
+    return sorted(
+        customer
+        for customer, categories in customer_categories.items()
+        if len(categories) >= 2
+    )
+
+
+# Function to find customers who purchased both electronics and clothing.
+def find_electronics_and_clothing_customers(customers_by_category):
+    electronics = customers_by_category.get("Electronics", set())
+    clothing = customers_by_category.get("Clothing", set())
+    return sorted(electronics & clothing)
+
+
+# Function to format an amount as US currency.
+def format_currency(amount):
+    return f"${amount:,.2f}"
+
+
+# Function to print a formatted section heading.
+def print_heading(title):
+    print()
+    print(title)
+    print("-" * len(title))
+
+
+# Function to print each customer's products, spending, and classification.
+def print_customer_summary(customers, spending, classifications, customer_products):
+    print_heading("CUSTOMER SPENDING SUMMARY")
+    print(f"{'Customer':<16}{'Products ordered':<50}{'Spending':>12}  Classification")
+    print("-" * 104)
+
+    for customer in customers:
+        products = get_customer_products(customer_products, customer)
+        product_text = ", ".join(products)
+        print(
+            f"{customer:<16}{product_text:<50}"
+            f"{format_currency(spending[customer]):>12}  {classifications[customer]}"
+        )
+
+
+# Function to print the number of customers in each spending classification.
+def print_classification_summary(customers, classifications):
+    print_heading("CUSTOMER CLASSIFICATION COUNTS")
+
+    counts = {HIGH_VALUE: 0, MODERATE_VALUE: 0, LOW_VALUE: 0}
+    for customer in customers:
+        counts[classifications[customer]] += 1
+
+    for label in (HIGH_VALUE, MODERATE_VALUE, LOW_VALUE):
+        print(f"  {label:<20}: {counts[label]}")
+
+
+# Function to print revenue and order counts for each category.
+def print_category_revenue(category_revenue, order_counts):
+    print_heading("REVENUE BY PRODUCT CATEGORY")
+    total_revenue = sum(category_revenue.values())
+    print(f"{'Category':<14}{'Orders':>8}{'Revenue':>14}{'Share':>10}")
+    print("-" * 46)
+
+    ranked_categories = sorted(
+        category_revenue.items(), key=lambda item: (-item[1], item[0])
+    )
+    for category, revenue in ranked_categories:
+        share = 100.0 * revenue / total_revenue if total_revenue else 0.0
+        print(
+            f"  {category:<12}{order_counts[category]:>8}"
+            f"{format_currency(revenue):>14}{share:>9.1f}%"
+        )
+    print("-" * 46)
+    print(f"  {'Total':<12}{sum(order_counts.values()):>8}{format_currency(total_revenue):>14}")
+
+    print("\nNote: Revenue is based on selling prices only. Profit cannot be")
+    print("calculated because the dataset does not include product cost data.")
+
+
+# Function to print the unique products and categories.
+def print_unique_items(unique_products, unique_categories):
+    print_heading("UNIQUE PRODUCTS AND CATEGORIES")
+    print(f"Unique product categories ({len(unique_categories)}):")
+    print("  " + ", ".join(sorted(unique_categories)))
+    print(f"\nUnique products ({len(unique_products)}):")
+    print("  " + ", ".join(sorted(unique_products)))
+
+
+# Function to print how often each product was purchased.
+def print_product_frequency(frequency):
+    print_heading("PRODUCT PURCHASE FREQUENCY")
+    print(f"{'Product':<24}{'Times purchased':>16}")
+    print("-" * 40)
+
+    ranked_products = sorted(frequency.items(), key=lambda item: (-item[1], item[0]))
+    for product, count in ranked_products:
+        print(f"  {product:<22}{count:>16}")
+
+
+# Function to print the highest-spending customers.
+def print_top_customers(top_customers):
+    print_heading("TOP 3 HIGHEST-SPENDING CUSTOMERS")
+    for position, (customer, total) in enumerate(top_customers, start=1):
+        print(f"  {position}. {customer:<16}{format_currency(total):>12}")
+    print("\nTie rule: higher spending ranks first; equal spending is ordered")
+    print("alphabetically by customer name.")
+
+
+# Function to print category membership and cross-category findings.
+def print_cross_category_analysis(
+    customers_by_category,
+    electronics_customers,
+    multi_category_customers,
+    both_customers,
+):
+    print_heading("CUSTOMERS BY CATEGORY")
+    for category in sorted(customers_by_category):
+        buyers = sorted(customers_by_category[category])
+        print(f"  {category:<14}: {', '.join(buyers)}")
+
+    print_heading("CROSS-CATEGORY INSIGHTS")
+    print(f"Customers who bought electronics ({len(electronics_customers)}):")
+    print("  " + ", ".join(electronics_customers))
+
+    print(f"\nCustomers who bought from multiple categories "
+          f"({len(multi_category_customers)}):")
+    print("  " + ", ".join(multi_category_customers))
+
+    print(f"\nCustomers who bought both electronics and clothing "
+          f"({len(both_customers)}):")
+    print("  " + ", ".join(both_customers))
+
+
+# Function to print business insights and practical recommendations.
+def print_business_insights(
+    customers,
+    orders,
+    spending,
+    classifications,
+    category_revenue,
+    product_frequency,
+    customers_by_category,
+    multi_category_customers,
+    both_customers,
+):
+    total_revenue = round(sum(spending.values()), 2)
+    total_orders = len(orders)
+    high_value_customers = [
+        customer for customer in customers if classifications[customer] == HIGH_VALUE
+    ]
+    high_value_revenue = round(
+        sum(spending[customer] for customer in high_value_customers), 2
+    )
+    top_categories = sorted(
+        category_revenue.items(), key=lambda item: (-item[1], item[0])
+    )
+    top_category, top_revenue = top_categories[0]
+    top_three = find_top_customers(spending, 3)
+    top_three_revenue = round(sum(total for customer, total in top_three), 2)
+
+    most_frequent_product, most_frequent_count = sorted(
+        product_frequency.items(), key=lambda item: (-item[1], item[0])
+    )[0]
+
+    electronics_buyers = customers_by_category.get("Electronics", set())
+    clothing_buyers = customers_by_category.get("Clothing", set())
+
+    print_heading("BUSINESS INSIGHTS")
+
+    print(
+        f"1. {top_category} is the highest-revenue category at "
+        f"{format_currency(top_revenue)}, which is "
+        f"{100.0 * top_revenue / total_revenue:.1f}% of total revenue."
+    )
+    print(
+        f"2. {len(high_value_customers)} of {len(customers)} customers "
+        f"({100.0 * len(high_value_customers) / len(customers):.1f}%) are "
+        f"high-value buyers. They generate "
+        f"{format_currency(high_value_revenue)} "
+        f"({100.0 * high_value_revenue / total_revenue:.1f}% of revenue)."
+    )
+    print(
+        f"3. The top three customers generate "
+        f"{format_currency(top_three_revenue)} "
+        f"({100.0 * top_three_revenue / total_revenue:.1f}% of revenue), "
+        "so retention of key accounts matters."
+    )
+    print(
+        f"4. {most_frequent_product} is the most frequently purchased product "
+        f"({most_frequent_count} orders), but its price is low; frequency "
+        "alone does not imply high revenue."
+    )
+    print(
+        f"5. {len(multi_category_customers)} of {len(customers)} customers buy "
+        "from at least two categories, showing that multi-category baskets "
+        "are already common."
+    )
+    print(
+        f"6. Only {len(both_customers)} of {len(electronics_buyers)} electronics "
+        f"buyers also purchased clothing, while {len(clothing_buyers)} "
+        "customers bought clothing overall. There is room for targeted "
+        "cross-selling."
+    )
+    print(
+        f"7. The average order value is "
+        f"{format_currency(total_revenue / total_orders)} across "
+        f"{total_orders} orders."
+    )
+
+    print_heading("PRACTICAL RECOMMENDATIONS")
+    print("1. Prioritize retention offers for high-value and top-spending")
+    print("   customers, because a small group contributes most revenue.")
+    print("2. Bundle low-priced, frequently bought items such as")
+    print(f"   {most_frequent_product} with higher-value purchases to raise")
+    print("   average order value without discounting core products.")
+    print("3. Create targeted clothing promotions for electronics buyers;")
+    print("   most electronics buyers have not yet purchased clothing.")
+    print("4. Encourage multi-category baskets with category-based loyalty")
+    print("   rewards, since most customers already shop across categories.")
+    print("5. Collect product cost data before making profit or margin claims.")
+    print("   This project measures revenue only, not profit.")
+
+
+# Function to verify the analysis totals and spending classification boundaries.
+def run_self_checks(customers, orders, spending, category_revenue):
+    total_from_orders = round(sum(price for customer, product, price, category in orders), 2)
+    total_from_customers = round(sum(spending.values()), 2)
+    total_from_categories = round(sum(category_revenue.values()), 2)
+
+    if not total_from_orders == total_from_customers == total_from_categories:
+        raise AssertionError("Revenue totals do not match across calculations.")
+
+    if classify_spending(100.01) != HIGH_VALUE:
+        raise AssertionError("Spending above $100 must be high-value.")
+    if classify_spending(100.00) != MODERATE_VALUE:
+        raise AssertionError("Exactly $100 must be moderate-value.")
+    if classify_spending(50.00) != MODERATE_VALUE:
+        raise AssertionError("Exactly $50 must be moderate-value.")
+    if classify_spending(49.99) != LOW_VALUE:
+        raise AssertionError("Spending below $50 must be low-value.")
+
+    if len(spending) != len(customers):
+        raise AssertionError("Every customer must have a spending record.")
+
+    print("\nSelf-checks passed: revenue totals match and spending boundaries are correct.")
+
+
+# Function to run the customer order analysis and print its report.
+def main():
+    validate_data(CUSTOMERS, ORDERS, PRODUCT_CATEGORIES)
+
+    customer_products = build_customer_products(CUSTOMERS, ORDERS)
+    customer_categories = build_customer_categories(ORDERS)
+    customers_by_category = build_customers_by_category(ORDERS)
+
+    spending = calculate_customer_spending(CUSTOMERS, ORDERS)
+    classifications = {
+        customer: classify_spending(spending[customer]) for customer in CUSTOMERS
+    }
+
+    category_revenue = calculate_category_revenue(ORDERS)
+    order_counts = count_orders_per_category(ORDERS)
+    unique_products = get_unique_products(ORDERS)
+    unique_categories = get_unique_categories(PRODUCT_CATEGORIES)
+    electronics_customers = find_electronics_customers(ORDERS)
+    top_customers = find_top_customers(spending, 3)
+    product_frequency = count_product_frequency(ORDERS)
+    multi_category_customers = find_multi_category_customers(customer_categories)
+    both_customers = find_electronics_and_clothing_customers(customers_by_category)
+
+    print("=" * 78)
+    print("ANALYZING CUSTOMER ORDERS USING PYTHON")
+    print("College Course-End Project | Fictional dataset")
+    print("=" * 78)
+    print(f"Customers: {len(CUSTOMERS)}")
+    print(f"Orders: {len(ORDERS)}")
+    print(f"Total revenue: {format_currency(sum(spending.values()))}")
+    print(f"Average customer spending: "
+          f"{format_currency(sum(spending.values()) / len(CUSTOMERS))}")
+
+    print_customer_summary(
+        CUSTOMERS, spending, classifications, customer_products
+    )
+    print_classification_summary(CUSTOMERS, classifications)
+    print_category_revenue(category_revenue, order_counts)
+    print_unique_items(unique_products, unique_categories)
+    print_product_frequency(product_frequency)
+    print_top_customers(top_customers)
+    print_cross_category_analysis(
+        customers_by_category,
+        electronics_customers,
+        multi_category_customers,
+        both_customers,
+    )
+    print_business_insights(
+        CUSTOMERS,
+        ORDERS,
+        spending,
+        classifications,
+        category_revenue,
+        product_frequency,
+        customers_by_category,
+        multi_category_customers,
+        both_customers,
+    )
+
+    run_self_checks(CUSTOMERS, ORDERS, spending, category_revenue)
+
+# Entry point for the script to execute the main function when run directly.
+if __name__ == "__main__":
+    main()
