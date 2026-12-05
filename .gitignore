@@ -1,0 +1,11 @@
+# Datasets, raw archives, and model weights
+*.zip
+*.pt
+*.pth
+*.keras
+*.h5
+*.onnx
+data/
+**/data/
+__pycache__/
+.ipynb_checkpoints/
